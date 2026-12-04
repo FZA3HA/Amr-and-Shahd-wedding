@@ -1,7 +1,6 @@
 # Amro & Shuhad — Wedding Invitation
 
 A static single-page wedding invitation site, inspired by
-https://ahmed-and-aya-wedding.vercel.app/, customized for Amro & Shuhad.
 
 ## Files
 - `index.html` — the whole site (HTML + CSS + JS, self-contained).
