@@ -1,28 +1,45 @@
-# Amro & Shuhad — Wedding Invitation
+# Amr & Shahd — Wedding Invitation
 
-A static single-page wedding invitation site, inspired by
+A static single-page wedding invitation site, customized for Amr & Shahd.
+
+## Live
+- **Published**: https://fza3ha.github.io/Amr-and-Shahd-wedding/
+- **Repo**: https://github.com/FZA3HA/Amr-and-Shahd-wedding
 
 ## Files
-- `index.html` — the whole site (HTML + CSS + JS, self-contained).
+- `index.html` — the whole site (HTML + CSS + JS).
+- `images/` — `hero.png`, `moment1.png`, `moment2.png`, `moment3.png`.
+- `vercel.json` — optional Vercel config.
+- Deployable to any static host (GitHub Pages, Vercel, Netlify, ...).
 
-## Preview locally
-Open `index.html` in any browser, or serve the folder:
+## Preview locally (optional)
+Open `index.html` in any browser, or serve the folder locally (since the page uses relative `images/`):
 ```
-python -m http.server 8099
+python -m http.server
 ```
-then visit http://localhost:8099
+then visit http://localhost:8000
 
-## Deploy to Vercel
-1. Create a new project on Vercel and import this folder (or drag-and-drop).
-2. No build step needed — it's a static site.
+## Deploy
+### GitHub Pages
+1. Push the repo to GitHub.
+2. Settings → Pages → Source: branch `main`, folder `/ (root)` → Save.
+3. Site at `https://<user>.github.io/<repo>/`.
+
+### Vercel / Netlify
+- Import the repo. No build step; framework "Other". 
 
 ## Customize
 - Names, date, time, venue, address, map link: edit the text in `index.html`.
-- Countdown target date: change `var T=new Date('2026-03-13T20:00:00+03:00')` (use your timezone offset).
-- Photos: replace the placeholder SVG data-URIs (`data:image/svg+xml;base64,...`) with your own image data-URIs or file paths.
-- Guestbook: disabled by default (credentials cleared) so it never writes to the original site's database. To enable, create your own Supabase project and fill `U` and `K` in the script.
+- **Countdown target**: change `var T=new Date('2027-03-13T19:00:00+03:00')` in the `<script>`. Use your timezone offset.
+- **Date shown**: "Saturday, 13 March 2027"; **time**: "7:00 PM to 9:00 PM".
+- **Photos**: replace `images/hero.png`, `images/moment1-3.png`.
+- **Font**: Kalam (Google Fonts) for a consistent typeface across mobile and desktop.
+- **Guestbook**: client-side, saved in the visitor's browser `localStorage` under key `amr-shahd-guestbook`. Nothing is sent to any server. 
+- **Share invitation**: uses the browser's native share sheet (`navigator.share`) or copies the link to the clipboard.
 
-## Notes
-- Fonts fall back to system fonts (Georgia / cursive) since the original custom fonts are not embedded.
-- Floating hearts/butterflies and tap hearts are included.
-- Guestbook messages are stored in Supabase table `guestbook` with columns `name`, `message`, `created_at`.
+## Details
+- **Couple**: Amr & Shahd
+- **Date**: Saturday, 13 March 2027
+- **Time**: 7:00 PM to 9:00 PM
+- **Venue**: The View Hall, Al-Jalaa Club (نادي الجلاء), Baghdad, Iraq
+- **Map**: https://maps.app.goo.gl/YRzbHREw3ERjb4RT7
