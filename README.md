@@ -4,7 +4,6 @@ A static single-page wedding invitation site, customized for Amr & Shahd.
 
 ## Live
 - **Published**: https://fza3ha.github.io/Amr-and-Shahd-wedding/
-- **Repo**: https://github.com/FZA3HA/Amr-and-Shahd-wedding
 
 ## Files
 - `index.html` — the whole site (HTML + CSS + JS).
